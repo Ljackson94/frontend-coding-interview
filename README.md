@@ -39,3 +39,7 @@ Thank you for taking the time to interview with Clever. This coding challenge is
 Remember, please don't spend too much time on this. In fact, save a little time and **add a section to the README** outlining what else you'd do differently to make this a production ready app.
 
 **Any questions**, just let us know. Send emails to <a href="mailto:nykolle.araujo@movewithclever.com">nykolle.araujo@movewithclever.com</a>. Good luck!
+
+### My Additions
+
+I would definitely start by adding a "Sign out" button to the All photos page and functionality for the "Forget password?" link. Some nice-to-haves would be a filter/sort button for images and an profile page that would store a user's liked photos.

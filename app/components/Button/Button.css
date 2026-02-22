@@ -1,0 +1,14 @@
+/* Generic CSS for Button component.*/
+
+.button-format {
+    width: 319px;
+    height: 44px;
+    color: white; 
+    background-color: #0075EB; 
+    border-color: #0075EB; 
+    font-size: 16px;
+    font-weight: bold;
+    font-family: "Helvetica";
+    border: none;
+    border-radius: 8px;
+}

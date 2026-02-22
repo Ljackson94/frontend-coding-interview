@@ -1,0 +1,13 @@
+/* CSS for Input textbox component*/
+
+.input-format {
+    border: 1px solid #9CA3AF;
+    width: 315px;
+    height: 44px;
+    border-radius: 8px;
+    background-color: white;
+    font-family: "Helvetica";
+    font-size: 16px;
+    color: #111827;
+    margin-bottom: 23px;
+}

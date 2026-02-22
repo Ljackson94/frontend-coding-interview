@@ -1,0 +1,18 @@
+/* CSS for main page which is Sign In*/
+
+.container {
+    width: 100%;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    justify-content: center; 
+    min-height: 100vh;    
+    gap: 15px;    
+}
+.image-logo {
+    margin-bottom: 24px;
+}
+
+.sign-in-title {
+    margin-bottom: 40px;
+}

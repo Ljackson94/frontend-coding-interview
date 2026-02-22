@@ -1,0 +1,11 @@
+/* Generic CSS for all pics page*/
+
+.container {
+    width: 100%;
+    display: flex;
+    flex-direction: column; 
+    align-items: flex-start; 
+    justify-content: center;
+    min-height: 100vh;     
+    gap: 15px;       
+}
